@@ -1,0 +1,20 @@
+# SITE SETTINGS - you rarely need to touch this file
+title: Pabitra Saha
+description: Pabitra Saha is a supply chain and logistics manager in Kolkata, India. Projects, experience and articles on freight, fleet management, warehousing and process improvement.
+timezone: Asia/Kolkata
+lang: en-IN
+
+# After you connect your own domain, remove the # below and put your domain:
+# url: https://www.yourdomain.com
+
+# After Google Search Console gives you a verification code, paste it between the quotes:
+google_verification: ""
+
+permalink: /articles/:title/
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+exclude: [README.md]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: article }

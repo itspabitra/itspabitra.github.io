@@ -1,0 +1,37 @@
+{%- assign c = site.data.content -%}
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.layout == "article" %}{{ page.title }} | {{ c.name }}{% else %}{{ c.name }} | Supply Chain and Logistics Manager, Kolkata{% endif %}</title>
+{%- assign desc = page.summary | default: site.description %}
+<meta name="description" content="{{ desc | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="{% if page.layout == 'article' %}article{% else %}profile{% endif %}">
+<meta property="og:title" content="{{ page.title | default: c.name | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:image" content="{{ c.photo | absolute_url }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+{% if site.google_verification != "" %}<meta name="google-site-verification" content="{{ site.google_verification }}">{% endif %}
+<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% if page.layout == "article" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ desc | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","author":{"@type":"Person","name":{{ c.name | jsonify }},"url":"{{ '/' | absolute_url }}"}}</script>
+{% else %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":{{ c.name | jsonify }},"jobTitle":{{ c.role | split: "," | first | jsonify }},"description":{{ c.intro | jsonify }},"url":"{{ '/' | absolute_url }}","image":"{{ c.photo | absolute_url }}","worksFor":{"@type":"Organization","name":"NowPurchase"},"address":{"@type":"PostalAddress","addressLocality":"Kolkata","addressCountry":"IN"},"knowsAbout":["Supply chain management","Logistics","Transportation management","Fleet management","Process improvement"],"sameAs":[{{ c.linkedin | jsonify }}{% if c.github != "" %},{{ c.github | jsonify }}{% endif %}]}}</script>
+{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="mark" href="{{ '/' | relative_url }}">{{ c.name }}</a>
+<nav aria-label="Main">{% assign h = "/" | relative_url %}{% assign links = "Projects,Field,Career,Awards,Articles,Contact" | split: "," %}{% for l in links %}<a href="{{ h }}#{{ l | downcase }}">{{ l }}</a>{% endfor %}</nav></header>
+<main id="main">{{ content }}</main>
+<footer class="foot"><p>{{ c.name }}, {{ c.place }}</p><p><a href="mailto:{{ c.email }}">{{ c.email }}</a></p><p><a href="{{ c.linkedin }}">LinkedIn</a>{% if c.github != "" %} · <a href="{{ c.github }}">GitHub</a>{% endif %}</p></footer>
+<dialog id="zoom" aria-label="Larger picture"><button type="button">Close</button><img alt=""></dialog>
+<script src="{{ '/assets/site.js' | relative_url }}"></script>
+</body>
+</html>

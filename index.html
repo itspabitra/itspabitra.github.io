@@ -1,0 +1,23 @@
+---
+layout: base
+---
+{% assign c = site.data.content %}
+<section class="hero"><div class="hi"><div><h1>{{ c.name }}</h1><p class="role">{{ c.role }}</p><p class="intro">{{ c.intro }}</p>
+<p class="acts"><a class="btn" href="#projects">See my projects</a><a class="btn alt" href="{{ c.linkedin }}">LinkedIn</a></p></div>
+<img class="me" src="{{ c.photo | relative_url }}" alt="{{ c.name }}, supply chain and logistics manager" width="630" height="788"></div>
+{% include scene.html %}</section>
+<section class="nums" aria-label="Key numbers"><dl>{% for n in c.numbers %}<div><dt>{{ n.label }}</dt><dd>{{ n.figure }}</dd></div>{% endfor %}</dl></section>
+<section class="about band"><img src="{{ c.about_photo | relative_url }}" alt="{{ c.name }} working on a laptop" loading="lazy">
+<div><h2>About me</h2>{% for p in c.about %}<p>{{ p }}</p>{% endfor %}{% if c.cv != "" %}<p><a class="cv" href="{{ c.cv | relative_url }}">Download my CV (PDF)</a></p>{% endif %}</div></section>
+<section class="projects band" id="projects"><h2>Tools I have built</h2><p class="lead">Working tools from my logistics work. The pictures use sample data, not company data.</p>
+{% for p in c.projects %}<article class="proj"><div class="txt"><h3>{{ p.title }}</h3><dl><dt>Problem</dt><dd>{{ p.problem }}</dd><dt>What I built</dt><dd>{{ p.built }}</dd><dt>Result</dt><dd class="res">{{ p.result }}</dd></dl><p class="tools">{{ p.year }}. {{ p.tools }}</p></div>
+{% if p.image %}<img class="pic" src="{{ p.image | relative_url }}" alt="{{ p.title }}" loading="lazy">{% else %}{% include visual.html kind=p.visual %}{% endif %}</article>{% endfor %}</section>
+<section class="field band" id="field"><h2>In the field</h2><p class="lead">Freight is easier to plan once you have stood where it moves.</p><div class="g4">{% for f in c.field %}<figure><img src="{{ f.image | relative_url }}" alt="{{ c.name }}: {{ f.caption }}" loading="lazy"><figcaption>{{ f.caption }}</figcaption></figure>{% endfor %}</div></section>
+<section class="career band" id="career"><h2>The road so far</h2><ol>{% for j in c.career %}<li><div class="stone"><b>{{ j.year }}</b>{% if j.logo %}<img src="{{ j.logo | relative_url }}" alt="{{ j.company }} logo">{% else %}<span>{{ j.company }}</span>{% endif %}</div><h3>{{ j.role }}</h3><p class="dates"><b>{{ j.company }}</b><br>{{ j.dates }}</p><ul>{% for x in j.points %}<li>{{ x }}</li>{% endfor %}</ul></li>{% endfor %}</ol></section>
+<section class="awards band" id="awards"><h2>Awards</h2><div class="won">{% for f in c.award_photos %}<figure><img src="{{ f.image | relative_url }}" alt="{{ c.name }} with the {{ f.title }} award" loading="lazy"><figcaption><b>{{ f.title }}</b>{{ f.text }}</figcaption></figure>{% endfor %}</div>
+<ul class="certs c4">{% for f in c.award_certificates %}<li><a class="zoom" href="{{ f.image | relative_url }}"><img src="{{ f.image | relative_url }}" alt="{{ f.title }} certificate, {{ f.text }}" loading="lazy"></a><h3>{{ f.title }}</h3><p>{{ f.text }}</p></li>{% endfor %}</ul></section>
+<section class="learn band" id="certifications"><h2>Certifications</h2><ul class="certs c3">{% for f in c.certifications %}<li><a class="zoom" href="{{ f.image | relative_url }}"><img src="{{ f.image | relative_url }}" alt="{{ f.title }} certificate, {{ f.text }}" loading="lazy"></a><h3>{{ f.title }}</h3><p>{{ f.text }}</p></li>{% endfor %}</ul><p class="also">{% for x in c.more_education %}{{ x }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</p>
+<h2 class="sk">Skills</h2><dl>{% for s in c.skills %}<div><dt>{{ s.group }}</dt><dd>{{ s.items }}</dd></div>{% endfor %}</dl></section>
+<section class="events band" id="events"><h2>Industry events</h2><div class="g4 ev">{% for f in c.events %}<figure><img src="{{ f.image | relative_url }}" alt="{{ c.name }}: {{ f.caption }}" loading="lazy"><figcaption>{{ f.caption }}</figcaption></figure>{% endfor %}</div></section>
+<section class="articles band" id="articles"><h2>Articles</h2><ul>{% for a in site.posts %}<li><a href="{{ a.url | relative_url }}"><h3>{{ a.title }}</h3><p>{{ a.summary }}</p><time datetime="{{ a.date | date_to_xmlschema }}">{{ a.date | date: "%-d %B %Y" }}</time></a></li>{% endfor %}</ul></section>
+<section class="contact" id="contact"><div class="band"><h2>Let’s talk logistics</h2><p>Write to me about freight, fleets, warehousing or automating a slow process.</p><p class="mail"><a href="mailto:{{ c.email }}">{{ c.email }}</a></p><p><a class="btn" href="{{ c.linkedin }}">Connect on LinkedIn</a></p></div><img src="{{ c.contact_photo | relative_url }}" alt="{{ c.name }} on a call at his desk" loading="lazy"></section>

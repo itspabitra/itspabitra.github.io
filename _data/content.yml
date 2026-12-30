@@ -1,0 +1,163 @@
+# ==========================================================
+#  THIS IS THE FILE YOU EDIT.
+#  Change the words after each colon. Keep the spaces at the
+#  start of each line, and keep the "quote marks".
+# ==========================================================
+
+name: "Pabitra Saha"
+role: "Deputy Manager – Supply Chain, NowPurchase"
+place: "Kolkata, India"
+intro: "I manage truck freight, fleets and warehouse logistics, and I build the tools that help my team plan and track it."
+photo: "/photos/profile.jpg"
+about_photo: "/photos/at-work.jpg"
+contact_photo: "/photos/on-a-call.jpg"
+email: "sahapabitra45@gmail.com"
+linkedin: "https://www.linkedin.com/in/pabitra-saha-24695a17a/"
+github: ""
+cv: "/files/Pabitra-Saha-CV.pdf"
+
+numbers:
+  - figure: "500"
+    label: "truck trips managed a month"
+  - figure: "8"
+    label: "warehouses across 3 clusters"
+  - figure: "33%"
+    label: "rise in rental fleet utilization"
+  - figure: "40–45%"
+    label: "less manual work after automation"
+
+about:
+  - "I am a supply chain and logistics manager with nearly 7 years of experience in full-truckload freight, fleet management, 3PL and last-mile networks."
+  - "I trained as a mechanical engineer and started in courier operations, managing channel partners at DTDC and service centres at XpressBees. At NowPurchase I now lead logistics for raw materials moving to foundries and steel plants."
+  - "Much of my work is fixing the process behind a problem. When the right tool does not exist, I build it."
+
+# visual can be: tracker, fleet, estimator, detention
+# To show your own picture instead, add a line:  image: "/photos/yourpicture.jpg"
+projects:
+  - title: "In-Transit Tracker"
+    year: "2026"
+    visual: tracker
+    problem: "On long routes, a delay or breakdown has to be caught before the customer calls about it."
+    built: "A dashboard for market and rental trucks. It prepares WhatsApp follow-ups for each cluster team three times a day and records the replies."
+    result: "Missing ETAs, delays and unanswered follow-ups are escalated by priority, with no added software cost."
+    tools: "Google Apps Script, Google Sheets, HTML"
+  - title: "Fleet Savings Dashboard"
+    year: "2026"
+    visual: fleet
+    problem: "A rental truck is a fixed cost, so every idle day makes the other trips more expensive."
+    built: "A live comparison of rental and market vehicle costs, with trips per truck and idle days, backed by a rolling 3–5 day dispatch plan."
+    result: "Rental fleet utilization rose by 33%, reviewed every week."
+    tools: "Google Apps Script, Google Sheets, dispatch planning SOP"
+  - title: "Freight Cost Estimator"
+    year: "2026"
+    visual: estimator
+    problem: "A new route needs a fair freight rate quickly, before transporters are asked to quote."
+    built: "An estimator that prices a load by tonnage and distance, calibrated on 4,742 past truck movements, with percentile benchmarks."
+    result: "Transporter quotes can be checked against past movements before a rate is agreed."
+    tools: "Google Sheets, data analysis, freight costing"
+  - title: "Detention Dashboard"
+    year: "2026"
+    visual: detention
+    problem: "Waiting time at loading and unloading points adds cost, and it is easy to lose track of."
+    built: "A trip-wise view of detention by client, vendor and month, with separate exports for the sales and purchase teams."
+    result: "Each team sees the waiting time it can act on, trip by trip."
+    tools: "Google Apps Script, Google Sheets, Chart.js"
+
+career:
+  - year: "2020"
+    company: "DTDC Express"
+    logo: "/photos/logo-dtdc.png"
+    role: "Channel Management Officer"
+    dates: "February 2020 – January 2022"
+    points:
+      - "Managed 60+ channel partners in and around North 24 Parganas"
+      - "10th place in the PRM Ace contest, June 2021"
+  - year: "2022"
+    company: "XpressBees"
+    logo: "/photos/logo-xpressbees.png"
+    role: "Senior Executive – Channel Management"
+    dates: "February 2022 – August 2023"
+    points:
+      - "Managed 45+ service centres across 4 districts of South Bengal"
+      - "Raised First Attempt Strike Rate from 82% to 86%"
+      - "Reached 96% cash-on-delivery closure within two days"
+  - year: "2023"
+    company: "NowPurchase"
+    logo: "/photos/logo-nowpurchase.png"
+    role: "Assistant Manager – Supply Chain"
+    dates: "August 2023 – June 2026"
+    points:
+      - "Ran order fulfilment, vehicle placement and freight negotiation across West Bengal, Jharkhand, Odisha and Kolhapur"
+      - "NowPlayer of the Quarter, July–September 2024"
+  - year: "2026"
+    company: "NowPurchase"
+    logo: "/photos/logo-nowpurchase.png"
+    role: "Deputy Manager – Supply Chain"
+    dates: "July 2026 – present"
+    points:
+      - "Leads logistics across 3 clusters and 8 warehouses with 150+ transporters"
+      - "Manages 2 direct reports and guides a 10-member field team"
+
+skills:
+  - group: "Logistics"
+    items: "Transportation management, FTL freight, fleet management, dispatch planning, 3PL, warehouse operations, inventory control, reverse logistics"
+  - group: "Process"
+    items: "Process improvement, SOP design, cost optimization, freight negotiation, vendor management, KPI reporting"
+  - group: "Tools"
+    items: "Advanced Excel, Google Sheets, Google Apps Script, Looker Studio, Power BI, Zoho, AI-assisted automation"
+
+# Photos: put the picture in the photos folder, then add two lines here.
+field:
+  - image: "/photos/field-container-yard.jpg"
+    caption: "Container yard"
+  - image: "/photos/field-cargo-ship.jpg"
+    caption: "On board a cargo ship"
+  - image: "/photos/field-port.jpg"
+    caption: "Port visit"
+  - image: "/photos/field-plant.jpg"
+    caption: "Plant visit"
+
+award_photos:
+  - image: "/photos/award-value-champion-2025.jpg"
+    title: "Value Champion 2025"
+    text: "NowPurchase, for the value of agility"
+  - image: "/photos/award-nowplayer-2024.jpg"
+    title: "NowPlayer of the Quarter"
+    text: "NowPurchase, July–September 2024"
+
+award_certificates:
+  - image: "/photos/cert-xpressbees-top-performer.jpg"
+    title: "Top Performer"
+    text: "XpressBees, 2022"
+  - image: "/photos/cert-xpressbees-above-and-beyond.jpg"
+    title: "Above & Beyond"
+    text: "XpressBees, 2022"
+  - image: "/photos/cert-dtdc-prm-ace.jpg"
+    title: "PRM Ace, 10th place"
+    text: "DTDC, June 2021"
+  - image: "/photos/cert-dtdc-quiz.jpg"
+    title: "Continuous Learning quiz, 5th place"
+    text: "DTDC, January 2021"
+
+certifications:
+  - image: "/photos/cert-kpmg-green-belt.jpg"
+    title: "Lean Six Sigma Green Belt Certification Programme"
+    text: "KPMG in India, April 2025"
+  - image: "/photos/cert-iit-roorkee.jpg"
+    title: "Professional Certificate in Supply Chain Management and Analytics"
+    text: "IIT Roorkee with Imarticus Learning, 2023, Gold category"
+  - image: "/photos/cert-cilt-diploma.jpg"
+    title: "International Diploma in Logistics and Transport"
+    text: "The Chartered Institute of Logistics and Transport, June 2021"
+
+more_education:
+  - "Bachelor’s Degree in Mechanical Engineering, Techno Main Salt Lake, 2020"
+  - "Business Intelligence using Power BI, Skill Nation"
+
+events:
+  - image: "/photos/event-logiseast-2025.jpg"
+    caption: "CII LogisEast, Kolkata, August 2025"
+  - image: "/photos/event-exim-india-2026.jpg"
+    caption: "EXIM India event, March 2026"
+  - image: "/photos/event-exim-floor-2026.jpg"
+    caption: "On the EXIM India floor"

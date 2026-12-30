@@ -1,0 +1,23 @@
+{% case include.kind %}
+{% when "tracker" %}
+<div class="demo"><p class="sample">Sample data</p><ul class="trucks">
+<li><b>Truck A</b><span>Howrah to Jamshedpur</span><i style="--p:82%"></i><em class="ok">On time</em></li>
+<li><b>Truck B</b><span>Howrah to Pune</span><i style="--p:46%"></i><em class="ok">On time</em></li>
+<li><b>Truck C</b><span>Jamshedpur to Coimbatore</span><i style="--p:61%"></i><em class="late">Delayed</em></li>
+<li><b>Truck D</b><span>Howrah to Bokaro</span><i style="--p:20%"></i><em class="miss">ETA missing</em></li>
+</ul></div>
+{% when "fleet" %}
+<div class="demo"><p class="sample">Sample data: cost per trip, market truck = 100</p><ul class="bars">
+<li><span>Local route</span><i class="m" style="--w:100%">Market 100</i><i class="r" style="--w:68%">Rental 68</i></li>
+<li><span>Medium route</span><i class="m" style="--w:100%">Market 100</i><i class="r" style="--w:76%">Rental 76</i></li>
+<li><span>Long route</span><i class="m" style="--w:100%">Market 100</i><i class="r" style="--w:94%">Rental 94</i></li>
+</ul></div>
+{% when "estimator" %}
+<div class="demo est"><p class="sample">Working demo with made-up rates</p>
+<label for="est-t">Load <output id="est-to">18 tonnes</output></label><input id="est-t" type="range" min="3" max="25" value="18">
+<label for="est-d">Distance <output id="est-do">280 km</output></label><input id="est-d" type="range" min="20" max="1500" step="20" value="280">
+<p class="rate"><strong id="est-r">₹870</strong> per tonne</p><p id="est-g">Typical quotes: ₹780 to ₹1,040</p></div>
+{% when "detention" %}
+<div class="demo"><p class="sample">Sample data: waiting days a month</p><ul class="cols">
+<li><i style="--h:92%"></i><b>46</b><span>Jan</span></li><li><i style="--h:80%"></i><b>40</b><span>Feb</span></li><li><i style="--h:84%"></i><b>42</b><span>Mar</span></li><li><i style="--h:62%"></i><b>31</b><span>Apr</span></li><li><i style="--h:50%"></i><b>25</b><span>May</span></li><li class="now"><i style="--h:42%"></i><b>21</b><span>Jun</span></li></ul></div>
+{% endcase %}
